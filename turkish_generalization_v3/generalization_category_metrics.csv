@@ -1,0 +1,9 @@
+﻿category,records,quantity_accuracy,unit_accuracy,ingredient_accuracy,exact_match
+Aralık,5,0.8,0.8,0.8,0.8
+Belirsiz miktar,5,1.0,1.0,0.6,0.6
+Hazırlama,5,1.0,1.0,0.6,0.6
+Karmaşık,5,1.0,1.0,0.8,0.8
+Kesir,5,1.0,1.0,1.0,1.0
+Kısaltma,5,1.0,1.0,1.0,1.0
+Standart,5,1.0,1.0,1.0,1.0
+Yazılı sayı,5,0.8,0.8,0.8,0.8

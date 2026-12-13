@@ -1,0 +1,41 @@
+﻿category,raw_text,true_quantity,true_range_end,true_unit,true_ingredient
+Standart,6 adet kuru kayısı,6.0,,adet,kuru kayısı
+Standart,400 gram dana eti,400.0,,gram,dana eti
+Standart,2 su bardağı kırmızı mercimek,2.0,,su bardağı,kırmızı mercimek
+Standart,3 yemek kaşığı üzüm sirkesi,3.0,,yemek kaşığı,üzüm sirkesi
+Standart,1 paket kuru maya,1.0,,paket,kuru maya
+Kesir,2¼ bardak süt,2.25,,bardak,süt
+Kesir,⅓ su bardağı tahin,0.3333333333333333,,su bardağı,tahin
+Kesir,"0,75 litre et suyu",0.75,,litre,et suyu
+Kesir,4 1/2 yemek kaşığı irmik,4.5,,yemek kaşığı,irmik
+Kesir,Yarım demet taze soğan,0.5,,demet,taze soğan
+Yazılı sayı,Kırk beş gram fındık,45.0,,gram,fındık
+Yazılı sayı,Üç yüz gram somon,300.0,,gram,somon
+Yazılı sayı,Doksan iki gram kakao,92.0,,gram,kakao
+Yazılı sayı,Beş yüz yirmi gram un,520.0,,gram,un
+Yazılı sayı,Bin gram patates,1000.0,,gram,patates
+Aralık,5-7 adet çilek,5.0,7.0,adet,çilek
+Aralık,50 ile 80 gram ceviz,50.0,80.0,gram,ceviz
+Aralık,Üç ile beş dal fesleğen,3.0,5.0,dal,fesleğen
+Aralık,"0,5–1 litre sebze suyu",0.5,1.0,litre,sebze suyu
+Aralık,Yarım ile bir bardak süt,0.5,1.0,bardak,süt
+Kısaltma,125gr margarin,125.0,,gram,margarin
+Kısaltma,750ml ayran,750.0,,mililitre,ayran
+Kısaltma,"0,5kg elma",0.5,,kilogram,elma
+Kısaltma,80 g bitter çikolata,80.0,,gram,bitter çikolata
+Kısaltma,2 lt tavuk suyu,2.0,,litre,tavuk suyu
+Hazırlama,200 gram dilimlenmiş mantar,200.0,,gram,mantar
+Hazırlama,2 adet haşlanmış yumurta,2.0,,adet,yumurta
+Hazırlama,3 adet yıkanmış salatalık,3.0,,adet,salatalık
+Hazırlama,1 kase ince kıyılmış lahana,1.0,,kase,lahana
+Hazırlama,150 gram kavrulmuş badem,150.0,,gram,badem
+Belirsiz miktar,Damak tadına göre kırmızı biber,,,,kırmızı biber
+Belirsiz miktar,Maydanoz göz kararı,,,,maydanoz
+Belirsiz miktar,Takriben 250 gram yoğurt,250.0,,gram,yoğurt
+Belirsiz miktar,Biraz karabiber,,,,karabiber
+Belirsiz miktar,Az miktarda tuz,,,,tuz
+Karmaşık,2 kahve fincanı Türk kahvesi,2.0,,kahve fincanı,türk kahvesi
+Karmaşık,3 avuç kuru üzüm,3.0,,avuç,kuru üzüm
+Karmaşık,4 adet yumurta (oda sıcaklığında),4.0,,adet,yumurta
+Karmaşık,"1 yemek kaşığı zeytinyağı, soğuk sıkım",1.0,,yemek kaşığı,zeytinyağı
+Karmaşık,2 büyük boy patates,2.0,,,patates

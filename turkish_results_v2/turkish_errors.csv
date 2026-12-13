@@ -1,0 +1,5 @@
+﻿category,raw_text,true_quantity,pred_quantity,true_range_end,pred_range_end,true_unit,pred_unit,true_ingredient,pred_ingredient,quantity_correct,unit_correct,ingredient_correct,exact_match
+Yazılı sayı,On iki adet badem,12.0,10.0,,,adet,,badem,iki adet badem,False,False,False,False
+Yazılı sayı,Yirmi gram şeker,20.0,,,,gram,,şeker,yirmi gram şeker,False,False,False,False
+Aralık,iki ile üç adet limon,2.0,2.0,3.0,,adet,,limon,ile üç adet limon,False,False,False,False
+Özel durum,Yaklaşık 200 gram et,200.0,,,,gram,,et,yaklaşık 200 gram et,False,False,False,False

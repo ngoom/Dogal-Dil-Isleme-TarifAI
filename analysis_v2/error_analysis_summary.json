@@ -1,0 +1,53 @@
+{
+    "Rule-Based": {
+        "quantity": {
+            "errors": 549,
+            "error_rate": 0.06918714555765595
+        },
+        "unit": {
+            "errors": 1498,
+            "error_rate": 0.18878386893509766
+        },
+        "ingredient": {
+            "errors": 4651,
+            "error_rate": 0.5861373660995589
+        }
+    },
+    "CRF": {
+        "quantity": {
+            "errors": 597,
+            "error_rate": 0.07523629489603025
+        },
+        "unit": {
+            "errors": 830,
+            "error_rate": 0.10459987397605545
+        },
+        "ingredient": {
+            "errors": 2504,
+            "error_rate": 0.31556395715185886
+        }
+    },
+    "paired_comparison": {
+        "both_correct": 2164,
+        "crf_only_correct": 2620,
+        "baseline_only_correct": 548,
+        "both_wrong": 2603
+    },
+    "quantity_ranges": {
+        "records": 210,
+        "baseline_quantity_accuracy": 0.7571428571428571,
+        "crf_quantity_accuracy": 0.0
+    },
+    "bio_coverage_analysis": {
+        "aligned": {
+            "records": 6867,
+            "baseline_exact_match": 0.37541866899665066,
+            "crf_exact_match": 0.6829765545361876
+        },
+        "not_aligned": {
+            "records": 1068,
+            "baseline_exact_match": 0.1254681647940075,
+            "crf_exact_match": 0.08801498127340825
+        }
+    }
+}

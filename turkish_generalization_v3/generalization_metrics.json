@@ -1,0 +1,12 @@
+{
+    "model": "Turkish Rule-Based V3",
+    "dataset_type": "New synthetic challenge dataset",
+    "total_records": 40,
+    "quantity_accuracy": 0.95,
+    "unit_accuracy": 0.95,
+    "ingredient_accuracy": 0.825,
+    "exact_match": 0.825,
+    "correct_records": 33,
+    "incorrect_records": 7,
+    "overlap_with_previous_evaluation": 0
+}

@@ -1,0 +1,22 @@
+{
+    "conflicting_records": 78442,
+    "conflicting_groups": 5984,
+    "conflict_types": {
+        "quantity": 728,
+        "range_end": 65,
+        "unit": 2522,
+        "ingredient": 4517
+    },
+    "largest_groups": {
+        "freshly ground pepper to taste": 1548,
+        "salt": 1232,
+        "salt to taste": 1168,
+        "2 tablespoons olive oil": 753,
+        "1/2 teaspoon salt": 725,
+        "salt and freshly ground pepper to taste": 699,
+        "1 bay leaf": 672,
+        "salt and freshly ground black pepper": 672,
+        "freshly ground black pepper": 665,
+        "2 tablespoons butter": 576
+    }
+}

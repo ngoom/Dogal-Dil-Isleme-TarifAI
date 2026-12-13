@@ -1,0 +1,16 @@
+{
+    "original_records": 179207,
+    "invalid_records_removed": 539,
+    "valid_records": 178668,
+    "conflicting_text_groups": 5984,
+    "conflicting_records_removed": 78442,
+    "duplicate_records_removed": 20878,
+    "cleaned_records": 79348,
+    "train_records": 63478,
+    "dev_records": 7935,
+    "test_records": 7935,
+    "train_dev_overlap": 0,
+    "train_test_overlap": 0,
+    "dev_test_overlap": 0,
+    "random_state": 42
+}

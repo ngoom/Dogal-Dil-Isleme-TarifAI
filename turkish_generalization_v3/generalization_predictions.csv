@@ -1,0 +1,41 @@
+﻿category,raw_text,true_quantity,pred_quantity,true_range_end,pred_range_end,true_unit,pred_unit,true_ingredient,pred_ingredient,quantity_correct,unit_correct,ingredient_correct,exact_match
+Standart,6 adet kuru kayısı,6.0,6.0,,,adet,adet,kuru kayısı,kuru kayısı,True,True,True,True
+Standart,400 gram dana eti,400.0,400.0,,,gram,gram,dana eti,dana eti,True,True,True,True
+Standart,2 su bardağı kırmızı mercimek,2.0,2.0,,,su bardağı,su bardağı,kırmızı mercimek,kırmızı mercimek,True,True,True,True
+Standart,3 yemek kaşığı üzüm sirkesi,3.0,3.0,,,yemek kaşığı,yemek kaşığı,üzüm sirkesi,üzüm sirkesi,True,True,True,True
+Standart,1 paket kuru maya,1.0,1.0,,,paket,paket,kuru maya,kuru maya,True,True,True,True
+Kesir,2¼ bardak süt,2.25,2.25,,,bardak,bardak,süt,süt,True,True,True,True
+Kesir,⅓ su bardağı tahin,0.3333333333333333,0.3333333333333333,,,su bardağı,su bardağı,tahin,tahin,True,True,True,True
+Kesir,"0,75 litre et suyu",0.75,0.75,,,litre,litre,et suyu,et suyu,True,True,True,True
+Kesir,4 1/2 yemek kaşığı irmik,4.5,4.5,,,yemek kaşığı,yemek kaşığı,irmik,irmik,True,True,True,True
+Kesir,Yarım demet taze soğan,0.5,0.5,,,demet,demet,taze soğan,taze soğan,True,True,True,True
+Yazılı sayı,Kırk beş gram fındık,45.0,45.0,,,gram,gram,fındık,fındık,True,True,True,True
+Yazılı sayı,Üç yüz gram somon,300.0,300.0,,,gram,gram,somon,somon,True,True,True,True
+Yazılı sayı,Doksan iki gram kakao,92.0,92.0,,,gram,gram,kakao,kakao,True,True,True,True
+Yazılı sayı,Beş yüz yirmi gram un,520.0,520.0,,,gram,gram,un,un,True,True,True,True
+Yazılı sayı,Bin gram patates,1000.0,,,,gram,,patates,bin gram patates,False,False,False,False
+Aralık,5-7 adet çilek,5.0,5.0,7.0,7.0,adet,adet,çilek,çilek,True,True,True,True
+Aralık,50 ile 80 gram ceviz,50.0,50.0,80.0,80.0,gram,gram,ceviz,ceviz,True,True,True,True
+Aralık,Üç ile beş dal fesleğen,3.0,3.0,5.0,5.0,dal,dal,fesleğen,fesleğen,True,True,True,True
+Aralık,"0,5–1 litre sebze suyu",0.5,0.5,1.0,1.0,litre,litre,sebze suyu,sebze suyu,True,True,True,True
+Aralık,Yarım ile bir bardak süt,0.5,0.5,1.0,,bardak,,süt,ile bir bardak süt,False,False,False,False
+Kısaltma,125gr margarin,125.0,125.0,,,gram,gram,margarin,margarin,True,True,True,True
+Kısaltma,750ml ayran,750.0,750.0,,,mililitre,mililitre,ayran,ayran,True,True,True,True
+Kısaltma,"0,5kg elma",0.5,0.5,,,kilogram,kilogram,elma,elma,True,True,True,True
+Kısaltma,80 g bitter çikolata,80.0,80.0,,,gram,gram,bitter çikolata,bitter çikolata,True,True,True,True
+Kısaltma,2 lt tavuk suyu,2.0,2.0,,,litre,litre,tavuk suyu,tavuk suyu,True,True,True,True
+Hazırlama,200 gram dilimlenmiş mantar,200.0,200.0,,,gram,gram,mantar,mantar,True,True,True,True
+Hazırlama,2 adet haşlanmış yumurta,2.0,2.0,,,adet,adet,yumurta,yumurta,True,True,True,True
+Hazırlama,3 adet yıkanmış salatalık,3.0,3.0,,,adet,adet,salatalık,salatalık,True,True,True,True
+Hazırlama,1 kase ince kıyılmış lahana,1.0,1.0,,,kase,kase,lahana,ince kıyılmış lahana,True,True,False,False
+Hazırlama,150 gram kavrulmuş badem,150.0,150.0,,,gram,gram,badem,kavrulmuş badem,True,True,False,False
+Belirsiz miktar,Damak tadına göre kırmızı biber,,,,,,,kırmızı biber,kırmızı biber,True,True,True,True
+Belirsiz miktar,Maydanoz göz kararı,,,,,,,maydanoz,maydanoz,True,True,True,True
+Belirsiz miktar,Takriben 250 gram yoğurt,250.0,250.0,,,gram,gram,yoğurt,yoğurt,True,True,True,True
+Belirsiz miktar,Biraz karabiber,,,,,,,karabiber,biraz karabiber,True,True,False,False
+Belirsiz miktar,Az miktarda tuz,,,,,,,tuz,az miktarda tuz,True,True,False,False
+Karmaşık,2 kahve fincanı Türk kahvesi,2.0,2.0,,,kahve fincanı,kahve fincanı,türk kahvesi,türk kahvesi,True,True,True,True
+Karmaşık,3 avuç kuru üzüm,3.0,3.0,,,avuç,avuç,kuru üzüm,kuru üzüm,True,True,True,True
+Karmaşık,4 adet yumurta (oda sıcaklığında),4.0,4.0,,,adet,adet,yumurta,yumurta,True,True,True,True
+Karmaşık,"1 yemek kaşığı zeytinyağı, soğuk sıkım",1.0,1.0,,,yemek kaşığı,yemek kaşığı,zeytinyağı,zeytinyağı,True,True,True,True
+Karmaşık,2 büyük boy patates,2.0,2.0,,,,,patates,büyük boy patates,True,True,False,False

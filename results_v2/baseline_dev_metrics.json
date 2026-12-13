@@ -1,0 +1,9 @@
+{
+    "model": "Rule-Based V2",
+    "evaluation_split": "dev",
+    "evaluated_records": 7935,
+    "quantity_accuracy": 0.9262759924385633,
+    "unit_accuracy": 0.8074354127284183,
+    "ingredient_accuracy": 0.41638311279143037,
+    "exact_match": 0.3473219911783239
+}

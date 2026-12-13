@@ -1,0 +1,8 @@
+﻿category,raw_text,true_quantity,pred_quantity,true_range_end,pred_range_end,true_unit,pred_unit,true_ingredient,pred_ingredient,quantity_correct,unit_correct,ingredient_correct,exact_match
+Yazılı sayı,Bin gram patates,1000.0,,,,gram,,patates,bin gram patates,False,False,False,False
+Aralık,Yarım ile bir bardak süt,0.5,0.5,1.0,,bardak,,süt,ile bir bardak süt,False,False,False,False
+Hazırlama,1 kase ince kıyılmış lahana,1.0,1.0,,,kase,kase,lahana,ince kıyılmış lahana,True,True,False,False
+Hazırlama,150 gram kavrulmuş badem,150.0,150.0,,,gram,gram,badem,kavrulmuş badem,True,True,False,False
+Belirsiz miktar,Biraz karabiber,,,,,,,karabiber,biraz karabiber,True,True,False,False
+Belirsiz miktar,Az miktarda tuz,,,,,,,tuz,az miktarda tuz,True,True,False,False
+Karmaşık,2 büyük boy patates,2.0,2.0,,,,,patates,büyük boy patates,True,True,False,False

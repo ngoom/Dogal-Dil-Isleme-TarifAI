@@ -1,0 +1,61 @@
+﻿category,raw_text,true_quantity,true_range_end,true_unit,true_ingredient
+Standart,4 adet havuç,4.0,,adet,havuç
+Standart,300 gram tavuk göğsü,300.0,,gram,tavuk göğsü
+Standart,2 su bardağı bulgur,2.0,,su bardağı,bulgur
+Standart,1 litre ayran,1.0,,litre,ayran
+Standart,3 yemek kaşığı bal,3.0,,yemek kaşığı,bal
+Standart,5 adet mantar,5.0,,adet,mantar
+Standart,2 dilim ekmek,2.0,,dilim,ekmek
+Standart,4 dal dereotu,4.0,,dal,dereotu
+Standart,1 kutu mısır,1.0,,kutu,mısır
+Standart,2 kase yoğurt,2.0,,kase,yoğurt
+Kesir,1/4 su bardağı sirke,0.25,,su bardağı,sirke
+Kesir,3/4 çay bardağı süt,0.75,,çay bardağı,süt
+Kesir,"0,5 litre su",0.5,,litre,su
+Kesir,"2,75 gram maya",2.75,,gram,maya
+Kesir,1 3/4 su bardağı yulaf,1.75,,su bardağı,yulaf
+Kesir,Yarım kilogram çilek,0.5,,kilogram,çilek
+Kesir,Çeyrek çay bardağı pekmez,0.25,,çay bardağı,pekmez
+Kesir,1½ su bardağı irmik,1.5,,su bardağı,irmik
+Kesir,¾ bardak su,0.75,,bardak,su
+Kesir,3 buçuk yemek kaşığı kakao,3.5,,yemek kaşığı,kakao
+Yazılı sayı,Üç diş sarımsak,3.0,,diş,sarımsak
+Yazılı sayı,Dört adet patlıcan,4.0,,adet,patlıcan
+Yazılı sayı,Beş tane zeytin,5.0,,adet,zeytin
+Yazılı sayı,Altı dal nane,6.0,,dal,nane
+Yazılı sayı,Yedi adet ceviz,7.0,,adet,ceviz
+Yazılı sayı,On gram kabartma tozu,10.0,,gram,kabartma tozu
+Yazılı sayı,Bir buçuk litre süt,1.5,,litre,süt
+Yazılı sayı,İki buçuk bardak su,2.5,,bardak,su
+Yazılı sayı,On iki adet badem,12.0,,adet,badem
+Yazılı sayı,Yirmi gram şeker,20.0,,gram,şeker
+Aralık,3-4 adet elma,3.0,4.0,adet,elma
+Aralık,100–150 gram peynir,100.0,150.0,gram,peynir
+Aralık,2 ile 4 yemek kaşığı yağ,2.0,4.0,yemek kaşığı,yağ
+Aralık,1-2 diş sarımsak,1.0,2.0,diş,sarımsak
+Aralık,250-300 ml süt,250.0,300.0,mililitre,süt
+Aralık,4—5 dal maydanoz,4.0,5.0,dal,maydanoz
+Aralık,"1,5-2 litre su",1.5,2.0,litre,su
+Aralık,2-3 tutam kekik,2.0,3.0,tutam,kekik
+Aralık,1/2-3/4 bardak süt,0.5,0.75,bardak,süt
+Aralık,iki ile üç adet limon,2.0,3.0,adet,limon
+Kısaltma,150g un,150.0,,gram,un
+Kısaltma,75 gr şeker,75.0,,gram,şeker
+Kısaltma,2kg portakal,2.0,,kilogram,portakal
+Kısaltma,300ml su,300.0,,mililitre,su
+Kısaltma,1 lt süt,1.0,,litre,süt
+Kısaltma,2 l su,2.0,,litre,su
+Kısaltma,10 mg safran,10.0,,miligram,safran
+Kısaltma,3 tane kabak,3.0,,adet,kabak
+Kısaltma,2 çorba kaşığı salça,2.0,,yemek kaşığı,salça
+Kısaltma,1 kâse mercimek,1.0,,kase,mercimek
+Özel durum,2 adet soyulmuş patates,2.0,,adet,patates
+Özel durum,100 gram ezilmiş ceviz,100.0,,gram,ceviz
+Özel durum,1 su bardağı haşlanmış nohut,1.0,,su bardağı,nohut
+Özel durum,3 adet iri doğranmış domates,3.0,,adet,domates
+Özel durum,2 yemek kaşığı un (elenmiş),2.0,,yemek kaşığı,un
+Özel durum,"200 gram ıspanak, yıkanmış",200.0,,gram,ıspanak
+Özel durum,Göz kararı pul biber,,,,pul biber
+Özel durum,Kekik isteğe göre,,,,kekik
+Özel durum,Damak tadına göre kimyon,,,,kimyon
+Özel durum,Yaklaşık 200 gram et,200.0,,gram,et

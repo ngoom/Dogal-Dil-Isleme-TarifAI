@@ -1,0 +1,74 @@
+{
+    "train": {
+        "total": 63478,
+        "accepted": 54840,
+        "rejected": 8638,
+        "coverage_percent": 86.39,
+        "rejection_reasons": {
+            "quantity_range": 1434,
+            "ingredient_not_unique_or_missing": 2799,
+            "unit_not_unique_or_missing": 1335,
+            "quantity_not_aligned": 3070
+        },
+        "label_distribution": {
+            "B-QTY": 51039,
+            "B-UNIT": 37016,
+            "O": 261714,
+            "B-ING": 54840,
+            "I-ING": 53115,
+            "I-QTY": 4012,
+            "I-UNIT": 137
+        }
+    },
+    "dev": {
+        "total": 7935,
+        "accepted": 6826,
+        "rejected": 1109,
+        "coverage_percent": 86.02,
+        "rejection_reasons": {
+            "unit_not_unique_or_missing": 160,
+            "quantity_range": 198,
+            "ingredient_not_unique_or_missing": 349,
+            "quantity_not_aligned": 402
+        },
+        "label_distribution": {
+            "B-QTY": 6351,
+            "B-UNIT": 4598,
+            "B-ING": 6826,
+            "I-ING": 6762,
+            "O": 33022,
+            "I-QTY": 506,
+            "I-UNIT": 21
+        }
+    },
+    "test": {
+        "total": 7935,
+        "accepted": 6867,
+        "rejected": 1068,
+        "coverage_percent": 86.54,
+        "rejection_reasons": {
+            "ingredient_not_unique_or_missing": 314,
+            "quantity_range": 210,
+            "quantity_not_aligned": 375,
+            "unit_not_unique_or_missing": 169
+        },
+        "label_distribution": {
+            "B-QTY": 6370,
+            "B-UNIT": 4616,
+            "O": 33448,
+            "B-ING": 6867,
+            "I-ING": 6719,
+            "I-QTY": 488,
+            "I-UNIT": 15
+        }
+    },
+    "total_label_distribution": {
+        "B-QTY": 63760,
+        "B-UNIT": 46230,
+        "O": 328184,
+        "B-ING": 68533,
+        "I-ING": 66596,
+        "I-QTY": 5006,
+        "I-UNIT": 173
+    }
+}

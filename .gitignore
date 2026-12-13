@@ -1,0 +1,66 @@
+# Python virtual environment
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# IDE settings
+.vscode/
+.idea/
+
+# Windows temporary files
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Backup files
+app_backup.py
+app_before_terracotta.py
+*.bak
+*.backup
+
+# Temporary UI update script
+apply_terracotta.py
+
+# Raw and processed datasets
+nyt_ingredients.csv
+data_v2/*.csv
+bio_data_v2/*.jsonl
+bio_data_v2/*.csv
+
+# Training logs
+*.log
+
+# Sensitive information
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Temporary files
+*.tmp
+# Legacy V1 scripts
+/baseline_rules.py
+/final_test.py
+/load_data.py
+/ml_model.py
+/preprocess.py
+
+# Legacy V1 datasets
+/train.csv
+/dev.csv
+/test.csv
+
+# Detailed predictions and dataset-derived records
+/results_v2/*.csv
+/results_v2/*.jsonl
+/results_optimized_v2/*.csv
+/results_optimized_v2/*.jsonl
+/final_results_v2/*.csv
+/final_results_v2/*.jsonl
+/analysis_v2/*.csv
+/analysis_v2/*.jsonl

@@ -1,0 +1,55 @@
+{
+    "model": "CRF V2",
+    "evaluation_split": "dev_bio",
+    "training_records": 54840,
+    "evaluated_records": 6826,
+    "training_seconds": 109.42150289996061,
+    "token_accuracy": 0.8904038838962917,
+    "weighted_token_f1": 0.8876462955853867,
+    "macro_token_f1": 0.7598302362412952,
+    "sequence_accuracy": 0.6930852622326399,
+    "entity_metrics": {
+        "QTY": {
+            "precision": 0.9981120201384519,
+            "recall": 0.9988978113682885,
+            "f1": 0.9985047611552688,
+            "tp": 6344,
+            "fp": 12,
+            "fn": 7
+        },
+        "UNIT": {
+            "precision": 0.933195020746888,
+            "recall": 0.9782514136581122,
+            "f1": 0.95519218517732,
+            "tp": 4498,
+            "fp": 322,
+            "fn": 100
+        },
+        "ING": {
+            "precision": 0.7408050970170866,
+            "recall": 0.7494872546147084,
+            "f1": 0.7451208855228664,
+            "tp": 5116,
+            "fp": 1790,
+            "fn": 1710
+        }
+    },
+    "micro_entity_metrics": {
+        "precision": 0.8825351177967039,
+        "recall": 0.8977777777777778,
+        "f1": 0.8900911955824526,
+        "tp": 15958,
+        "fp": 2124,
+        "fn": 1817
+    },
+    "correct_sequences": 4731,
+    "incorrect_sequences": 2095,
+    "model_size_mb": 2.3656721115112305,
+    "parameters": {
+        "algorithm": "lbfgs",
+        "c1": 0.1,
+        "c2": 0.1,
+        "max_iterations": 250,
+        "all_possible_transitions": true
+    }
+}
