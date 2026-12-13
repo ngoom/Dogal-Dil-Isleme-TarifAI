@@ -4,6 +4,12 @@
 
 **Sürüm:** V2.1 — Terracotta Edition
 
+## Canlı Uygulama (Live Demo)
+
+TarifAI uygulamasına herhangi bir kurulum yapmadan erişebilirsiniz.
+
+**[TarifAI — Canlı Uygulamayı Aç](https://tarifai-nlp.streamlit.app)**
+
 ## 1. Proje Hakkında
 
 TarifAI, doğal dilde yazılmış yemek tarifi malzemelerini otomatik olarak analiz eden ve yapılandırılmış verilere dönüştüren bir doğal dil işleme (NLP) projesidir.
